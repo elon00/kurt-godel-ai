@@ -1,12 +1,6 @@
+-- Grounded in kurt-godel-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=GODEL)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def kurt_godel_aiInitialPrice : Nat := 100000
+def kurt_godel_aiSlope : Nat := 10
+def kurt_godel_aiDecimals : Nat := 9
 end LeanVerify
